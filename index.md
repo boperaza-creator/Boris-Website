@@ -7,7 +7,7 @@ I enjoy playing guitar and programming.
 
 [UCSD Website](https://ucsd.edu)
 
-![Dog](dog.jpeg)
+![Dog](images (1).jpeg)
 
 <marquee scrollamount="30">
   <img src="https://media.tenor.com/R13A6iLVDoMAAAAj/running-skeleton-skeleton.gif" width="200">
